@@ -60,8 +60,6 @@ import javafx.scene.image.ImageView;
 import javafx.util.Callback;
 
 
-
-
 @Controller
 public class ClientController implements Initializable{
 
@@ -124,8 +122,6 @@ public class ClientController implements Initializable{
 
 	@FXML
 	private MenuItem deleteUsers;
-
-
 
 	@Autowired
 	private ClientServiceImpl clientService;
